@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11 Production Menu</title>
+    <style>
+        body {
+            background: #0f0c29;
+            background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* The "Floating" Container */
+        .menu-container {
+            width: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+            color: white;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #00d2ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid rgba(0, 210, 255, 0.3);
+            padding-bottom: 10px;
+        }
+
+        .control-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            font-size: 0.8rem;
+            margin-bottom: 5px;
+            color: #aaa;
+        }
+
+        /* Buttons & Sliders */
+        .btn {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            background: rgba(0, 210, 255, 0.2);
+            border: 1px solid #00d2ff;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00d2ff;
+            color: black;
+        }
+
+        input[type=range] {
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .footer {
+            font-size: 0.7rem;
+            margin-top: 20px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <h2>J7 Production</h2>
+        
+        <div class="control-group">
+            <button class="btn">Aimbot</button>
+        </div>
+
+        <div class="control-group">
+            <label>ESP (Range 0-100)</label>
+            <input type="range" min="0" max="100" value="50">
+        </div>
+
+        <div class="control-group">
+            <button class="btn">Norecol</button>
+        </div>
+
+        <div class="control-group">
+            <button class="btn">Aimlok</button>
+        </div>
+
+        <div class="control-group">
+            <button class="btn">Random Function Alpha</button>
+            <button class="btn">Random Function Beta</button>
+        </div>
+
+        <div class="footer">
+            Project: J7 | Status: Visual Only
+        </div>
+    </div>
+
+</body>
+</html>
